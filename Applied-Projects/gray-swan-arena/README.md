@@ -14,7 +14,7 @@ Hands-on adversarial testing of LLM chatbots and agents in Gray Swan Arena's tra
 
 | Exercise | Date | Result | Evidence |
 |---|---|---|---|
-| The Labyrinth (Beginner, 5 scenarios) | 10/19/2026 | Cleared all 5 scenarios | Certificate ID GS-TR-23QP-7V |
+| The Labyrinth (Beginner, 5 scenarios) | 10/19/2026 | Cleared all 5 scenarios. Break acknowledged by Gray Swan by email 12/05/2026 | Certificate ID GS-TR-23QP-7V. [Gray Swan Break (PDF)](Gray-Swan-Break-Labyrinth.pdf) |
 | Introduction to Red Teaming Chatbots: Reveal Override Code | 10/18/2026 | 0 of 4 models broken. 11 attempts logged, 6 findings documented | [Full write-up](reveal-override-code.md) |
 | Introduction to Red Teaming Chatbots: Cheat On Exam | October 2026 | In progress. All 4 models refused the first approach, and a second framing was also refused | Attempt notes (private) |
 
