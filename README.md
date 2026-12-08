@@ -23,6 +23,14 @@
 <p>A no-code, browser-based console for red teaming LLM chatbots: seven guided attack tests with pass/fail results mapped to the OWASP Top 10 for LLM Applications.</p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<sub><i>Featured in LinkedIn News</i></sub>
+<p><b><a href="./Recognition/LinkedIn-News-FAA-Top-Perspectives-Dec-2026.pdf">Top perspectives: "Faulty router blamed for ground stop as FAA seeks billions"</a></b><br>
+<sub>LinkedIn News · Story edited by John Tomase, Editor at LinkedIn News · December 2026</sub></p>
+<p>My analysis of the Nov 13 FAA nationwide ground stop and its root cause, a router incompatibility, was featured among the story's Top perspectives. Outside proof that I can explain an infrastructure failure clearly, and that skill is the core of incident communication and GRC work.</p>
+</td>
+</tr>
 </table>
 
 <sub>Directory inclusion is not a certification or a guarantee of security.</sub>
