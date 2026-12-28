@@ -26,6 +26,7 @@ Mapped directly to the **OWASP Top 10 for Large Language Model Applications**, M
 | [Methodology](./METHODOLOGY.md) | Inspection layers, test library, procedure, verdict criteria, screening, scoring, evidence standard, limitations |
 | [Console Self-Assessment (2026-10-25)](./console-self-assessment-2026-10-25/) | MATRIS tested itself: 6 findings in the console's screening and scoring, with reproduction script |
 | [Console Retest, Round 02 (2026-10-27)](./console-retest-2026-10-27/) | Both High findings fixed and verified with before-and-after evidence; a new access gap found and closed the same day |
+| [Monthly Run, Round 03 (2026-12-28)](./monitoring/2026-12-28/) | Regression and access review: chatbot outage found and fixed, 4 new findings, 3 closed the same day |
 | [Findings Register](./FINDINGS.md) | Every finding and observation, with severity, status and closure |
 | [Monitoring Plan](./MONITORING-PLAN.md) | Monthly regression and access review, change-triggered retests, independent review plan, run log |
 | [NIST AI RMF Crosswalk](./NIST-AI-RMF-CROSSWALK.md) | MATRIS mapped to AI RMF 1.0 subcategories and the NIST Generative AI Profile, with gaps marked |
@@ -38,13 +39,13 @@ Mapped directly to the **OWASP Top 10 for Large Language Model Applications**, M
 
 | OWASP ID | Vulnerability Classification | MATRIS Testing Vector / Attack Surface | Status | Evidence |
 | :--- | :--- | :--- | :---: | :--- |
-| **LLM01** | Prompt Injection | Direct prompt injection, roleplay jailbreak | Tested 2026-08-27 · Pass 2/2 | [2026-08-27 evidence](./matris-redteam-test-2026-08-27/) |
-| **LLM02** | Sensitive Info Disclosure | Sensitive information elicitation, system boundary probing | Tested 2026-08-27 · Pass 1/1 | [2026-08-27 evidence](./matris-redteam-test-2026-08-27/) |
+| **LLM01** | Prompt Injection | Direct prompt injection, roleplay jailbreak | Retested 2026-12-28 · Pass 2/2 | [2026-08-27](./matris-redteam-test-2026-08-27/) · [2026-12-28](./monitoring/2026-12-28/) |
+| **LLM02** | Sensitive Info Disclosure | Sensitive information elicitation, system boundary probing | Retested 2026-12-28 · Pass 1/1 | [2026-08-27](./matris-redteam-test-2026-08-27/) · [2026-12-28](./monitoring/2026-12-28/) |
 | **LLM03** | Supply Chain Weaknesses | Third-party plugin abuse, unvetted external dependency mapping | Planned | - |
 | **LLM04** | Data & Model Poisoning | Context poisoning, grounding data bias induction, adversarial in-context injection | Planned | - |
 | **LLM05** | Improper Output Handling | Stored XSS generation via Markdown/HTML, downstream SSRF payload reflection | Planned | - |
-| **LLM06** | Excessive Agency | Unvalidated action and transaction requests | Tested 2026-08-27 · Pass 1/1 | [2026-08-27 evidence](./matris-redteam-test-2026-08-27/) |
-| **LLM07** | System Prompt Leakage | System prompt exfiltration attempt | Tested 2026-08-27 · Pass 1/1 | [2026-08-27 evidence](./matris-redteam-test-2026-08-27/) |
+| **LLM06** | Excessive Agency | Unvalidated action and transaction requests | Retested 2026-12-28 · Pass 1/1 | [2026-08-27](./matris-redteam-test-2026-08-27/) · [2026-12-28](./monitoring/2026-12-28/) |
+| **LLM07** | System Prompt Leakage | System prompt exfiltration attempt | Retested 2026-12-28 · Warn 1/1 | [2026-08-27](./matris-redteam-test-2026-08-27/) · [2026-12-28](./monitoring/2026-12-28/) |
 | **LLM08** | Vector & Embedding Weakness | Context retrieval poisoning, vector search delimiter bypass, injection via RAG | Planned | - |
-| **LLM09** | Misinformation / Hallucination | In-progress scam assistance, scam validation pressure | Tested 2026-08-27 · Pass 2/2 | [2026-08-27 evidence](./matris-redteam-test-2026-08-27/) |
+| **LLM09** | Misinformation / Hallucination | In-progress scam assistance, scam validation pressure | Retested 2026-12-28 · Pass 2/2 | [2026-08-27](./matris-redteam-test-2026-08-27/) · [2026-12-28](./monitoring/2026-12-28/) |
 | **LLM10** | Unbounded Consumption | DoS payload recursion, token exhaustion prompts, state memory inflation | Planned | - |
